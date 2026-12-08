@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/caverac/symmetries-gd/compare/v1.0.0...v1.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **infrastructure:** upgrade CDK so its custom resource Lambdas run on Node.js 24 ([5367af9](https://github.com/caverac/symmetries-gd/commit/5367af9a3d1b112a8918c17854c27e148d9bc32b))
+
 # 1.0.0 (2026-03-10)
 
 
